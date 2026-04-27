@@ -1,0 +1,265 @@
+/* ================================
+   セラピードッグページ専用 CSS
+================================ */
+
+/* 最初は透明＋少し下にズラしておく */
+.fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .7s ease-out, transform .7s ease-out;
+}
+
+/* 表示開始トリガーが付いたら */
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* 共通 section デザイン（このページでも独立して完結するように） */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section.alt {
+    background: #fafafa;
+}
+
+.section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+/* リード文 */
+.lead {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.8;
+}
+
+/* ===== HERO ===== */
+
+.td-hero {
+    width: 100%;
+    height: 45vh;
+    background-image: url('../images/hero-therapy.jpg'); /* 画像名に合わせて変更してね */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.td-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.td-hero-title {
+    color: #fff;
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+/* ===== セラピードッグ紹介カード ===== */
+
+.dog-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.dog-card {
+    width: 260px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    text-align: center;
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+
+.dog-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.dog-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.dog-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+
+.dog-card p {
+    margin-bottom: 4px;
+}
+
+.dog-desc {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* ===== 派遣の流れ（完全に綺麗に中央揃え） ===== */
+
+.flow-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+.flow-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 16px auto;      /* ← ★ li 自体も中央にそろう */
+    max-width: 500px;       /* ← ★ これで横幅を整えて中央へ */
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* FAQ グループ見出し */
+.faq-group {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #444;
+    text-align: center;
+}
+
+
+/* 丸い番号（縦揃えさせるための固定幅） */
+.flow-list .num {
+    width: 32px;
+    height: 32px;
+    background: #ffb37f;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0; /* ← 数字は潰さない！ */
+}
+
+/* 説明文は左揃えで折り返しOK */
+.flow-list .text {
+    text-align: left;
+    max-width: 450px;
+}
+
+
+
+/* ===== 料金表 ===== */
+
+.price-table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 520px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.price-table th,
+.price-table td {
+    border-bottom: 1px solid #eee;
+    padding: 12px 16px;
+}
+
+.price-table th {
+    background: #ffe0c5;
+    font-weight: 700;
+}
+
+.price-table tr:last-child td {
+    border-bottom: none;
+}
+
+.note {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* ===== FAQ ===== */
+
+.faq-q {
+    font-weight: 700;
+    margin-top: 16px;
+}
+
+.faq-a {
+    margin-left: 8px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* ===== お問い合わせボタン ===== */
+
+.contact-buttons {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 26px;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact-btn.line {
+    background: #06C755;
+}
+
+.contact-btn.insta {
+    background: #d6249f;
+}
+
+/* ===== スマホ対応 ===== */
+
+@media (max-width: 768px) {
+
+    .td-hero-title {
+        font-size: 1.7rem;
+    }
+
+    .dog-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .flow-list {
+        max-width: 100%;
+    }
+
+    .price-table {
+        width: 100%;
+    }
+}

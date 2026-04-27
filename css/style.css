@@ -1,0 +1,574 @@
+/* =======================================
+   グローバル設定
+======================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+:root {
+    --wan-accent: #d67a35;
+    --wan-accent-soft: #ffe8d3;
+    --wan-accent-dark: #b95e1f;
+    --wan-bg: #fffdf8;
+    --wan-bg-alt: #f7f7f7;
+    --wan-card: #ffffff;
+    --wan-text: #333;
+}
+
+body {
+    background-color: var(--wan-bg);
+    background-image:
+        radial-gradient(circle at 24px 24px, rgba(214, 122, 53, 0.06) 0 4px, transparent 5px),
+        radial-gradient(circle at 42px 36px, rgba(214, 122, 53, 0.05) 0 3px, transparent 4px),
+        radial-gradient(circle at 58px 22px, rgba(214, 122, 53, 0.05) 0 3px, transparent 4px);
+    background-size: 140px 140px;
+    color: var(--wan-text);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+.page-main {
+    padding-top: 8px;
+}
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .6s ease, transform .6s ease;
+}
+
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =============================
+   お問い合わせセクション
+============================= */
+
+.contact-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    transition: 0.25s ease;
+    font-size: 1rem;
+}
+
+.contact-btn:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+/* LINEカラー */
+.contact-btn.line {
+    background: #06C755;
+}
+
+/* Instagramカラー */
+.contact-btn.insta {
+    background: #d6249f;
+}
+
+.contact-btn.primary {
+    background: linear-gradient(120deg, var(--wan-accent), var(--wan-accent-dark));
+}
+
+.pill-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px auto 24px;
+    padding: 0;
+}
+
+.pill-list li {
+    background: #fff;
+    border: 1px solid #efdfcf;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 0.92rem;
+    color: #585858;
+}
+
+
+
+/* =======================================
+   HEADER
+======================================= */
+
+.site-header {
+    width: 100%;
+    background: #ffffffdd;
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px #00000010;
+    border-bottom: 1px solid #f2e2d3;
+}
+
+.nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+}
+
+/* PCメニュー */
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--wan-text);
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--wan-accent);
+}
+
+.nav-links a.active {
+    color: var(--wan-accent);
+}
+
+.breadcrumbs {
+    max-width: 1100px;
+    margin: 18px auto 10px;
+    padding: 0 20px;
+    font-size: 0.9rem;
+    color: #6e6e6e;
+}
+
+.breadcrumbs a {
+    color: #5d5d5d;
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    color: var(--wan-accent);
+}
+
+/* ハンバーガー */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 28px;
+    height: 3px;
+    background: #333;
+    border-radius: 3px;
+}
+
+/* =======================================
+   HERO
+======================================= */
+
+.hero {
+    width: 100%;
+    height: 65vh;
+    background-image: url('../images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-title {
+    color: white;
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.hero-sub {
+    color: #eee;
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+/* =======================================
+   SECTION 共通
+======================================= */
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section.alt {
+    background: var(--wan-bg-alt);
+}
+
+.section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+.section-intro {
+    max-width: 820px;
+    margin: 0 auto 24px;
+    color: #4e4e4e;
+    font-size: 1.05rem;
+    line-height: 1.85;
+}
+
+/* ===== 共通コンテナ ===== */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =======================================
+   Instagram
+======================================= */
+
+.insta-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    max-width: 760px;
+    margin: 24px auto 28px;
+}
+
+.kpi-card {
+    background: var(--wan-card);
+    border: 1px solid #f0e2d5;
+    border-radius: 14px;
+    padding: 18px 14px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+
+.kpi-label {
+    font-size: 0.9rem;
+    color: #7b644f;
+    margin-bottom: 8px;
+}
+
+.kpi-value {
+    font-size: 1.38rem;
+    font-weight: 800;
+    color: #3f2d1f;
+}
+
+.problem-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.problem-card {
+    background: #fff;
+    border-radius: 14px;
+    border: 1px solid #f2e4d8;
+    padding: 16px 14px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.problem-card h3 {
+    font-size: 1rem;
+    color: #4a3524;
+    margin-bottom: 6px;
+}
+
+.problem-card p {
+    font-size: 0.93rem;
+    color: #595959;
+}
+
+.cta-panel {
+    max-width: 980px;
+    margin: 0 auto;
+    background: linear-gradient(130deg, #fff6ea, #fff);
+    border: 1px solid #efdcca;
+    border-radius: 18px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    padding: 30px 24px;
+}
+
+.cta-panel h2 {
+    margin-bottom: 12px;
+}
+
+.cta-panel p {
+    color: #545454;
+    margin-bottom: 16px;
+}
+
+.small-note {
+    display: block;
+    font-size: 0.84rem;
+    color: #7d7d7d;
+    margin-top: 10px;
+}
+
+/* =======================================
+   かわいいホバー演出（常時アイコンは出さない）
+======================================= */
+
+.nav-links a,
+.contact-btn,
+.contact-main-btn,
+.service-btn,
+.staff-btn,
+.menu-toggle {
+    position: relative;
+    transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-links a:hover,
+.contact-btn:hover,
+.contact-main-btn:hover,
+.service-btn:hover,
+.staff-btn:hover,
+.menu-toggle:hover {
+    transform: translateY(-2px) scale(1.03);
+    filter: saturate(1.08);
+}
+
+.contact-btn:hover,
+.contact-main-btn:hover,
+.service-btn:hover,
+.staff-btn:hover {
+    box-shadow: 0 8px 18px rgba(214, 122, 53, 0.28);
+}
+
+.floating-cta {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 2100;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #eedac7;
+    border-radius: 999px;
+    padding: 8px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+    backdrop-filter: blur(8px);
+}
+
+.floating-cta a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.86rem;
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 10px 12px;
+    white-space: nowrap;
+}
+
+.floating-cta a.line {
+    background: #06c755;
+}
+
+.floating-cta a.insta {
+    background: #d6249f;
+}
+
+.floating-cta a:hover {
+    opacity: 0.88;
+}
+
+/* =======================================
+   クリック位置の肉球エフェクト
+======================================= */
+
+.paw-pop {
+    position: fixed;
+    left: 0;
+    top: 0;
+    transform: translate(-50%, -50%) rotate(var(--paw-rotate, 0deg)) scale(var(--paw-scale, 1));
+    pointer-events: none;
+    z-index: 3000;
+    font-size: 1.2rem;
+    opacity: 0;
+    animation: paw-pop 0.85s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+
+@keyframes paw-pop {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -35%) rotate(var(--paw-rotate, 0deg)) scale(0.45);
+    }
+    15% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -130%) rotate(calc(var(--paw-rotate, 0deg) + 16deg)) scale(1.25);
+    }
+}
+
+/* =======================================
+   FOOTER
+======================================= */
+
+.site-footer {
+    background: #333;
+    color: white;
+    padding: 40px 20px 20px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    color: #eee;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #ff9f68;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #555;
+    margin-top: 20px;
+    padding-top: 15px;
+    color: #ccc;
+}
+
+/* =======================================
+   スマホ対応
+======================================= */
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-sub {
+        font-size: 1rem;
+    }
+
+    /* ハンバーガー表示 */
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* PCメニュー非表示 */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        right: 0;
+        top: 60px;
+        background: white;
+        width: 100%;
+        box-shadow: 0 4px 8px #00000020;
+    }
+
+    .nav-links a {
+        text-align: center;
+        padding: 15px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .staff-card {
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .staff-img {
+        margin: 0 auto;
+    }
+
+    .kpi-grid,
+    .problem-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .floating-cta {
+        left: 12px;
+        right: 12px;
+        bottom: 10px;
+        justify-content: center;
+        border-radius: 14px;
+        padding: 8px;
+    }
+
+    .floating-cta a {
+        flex: 1 1 0;
+        text-align: center;
+        font-size: 0.84rem;
+        padding: 11px 10px;
+    }
+}

@@ -1,0 +1,146 @@
+
+/* =======================================
+   選ばれる理由
+======================================= */
+
+.features {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.hero-cta {
+    margin-top: 20px;
+}
+
+.feature-card {
+    width: 300px;
+    background: white;
+    border: 1px solid #f0e2d5;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.feature-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* =======================================
+   サービス紹介
+======================================= */
+
+.service-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.service-card {
+    width: 320px;
+    background: white;
+    border: 1px solid #f0e2d5;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.service-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.service-btn {
+    display: inline-block;
+    padding: 10px 26px;
+    background: #ff9f68;
+    color: white;
+    border-radius: 24px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ===== トレーナー紹介 ===== */
+
+.staff-cards {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.staff-card {
+    width: 320px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.staff-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.18);
+}
+
+.staff-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 14px;
+}
+
+.staff-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+}
+
+.role {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #d4631c;     /* 濃いオレンジ（#ff8a3dはNG） */
+    margin-bottom: 8px;
+}
+
+.intro {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.staff-btn {
+    display: inline-block;
+    padding: 10px 24px;
+    background: #d96b1f;   /* 濃いオレンジ */
+    color: #ffffff;
+    border-radius: 24px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.staff-btn:hover {
+    background: #b85a18;
+}
+
+
+/* スマホ */
+@media (max-width: 768px) {
+    .staff-card {
+        width: 100%;
+        max-width: 340px;
+    }
+}
+

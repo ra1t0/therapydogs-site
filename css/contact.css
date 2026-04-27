@@ -1,0 +1,110 @@
+/* ==============================
+   CONTACT PAGE CSS
+============================== */
+
+.contact-hero {
+    min-height: 300px;
+    height: 40vh;
+    background-image: url('../images/contact-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.contact-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 20px;
+}
+
+.contact-hero-title {
+    color: #fff;
+    font-size: 2.2rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.contact-hero-sub {
+    color: #eee;
+    margin-top: 0;
+    line-height: 1.6;
+}
+
+.contact-lead {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-box {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.contact-main-btn {
+    display: inline-block;
+    padding: 16px 36px;
+    border-radius: 32px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.contact-main-btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+.contact-main-btn.line {
+    background: #06C755;
+}
+
+.contact-main-btn.insta {
+    background: #d6249f;
+}
+
+.contact-note {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.contact-template {
+    margin: 18px auto 20px;
+    max-width: 620px;
+    background: #fff;
+    border: 1px solid #ecd9c6;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: left;
+    font-size: 0.92rem;
+    color: #4a4a4a;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .contact-hero-title {
+        font-size: 1.8rem;
+    }
+
+    .contact-main-btn {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+}

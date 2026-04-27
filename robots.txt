@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://therapydogs-wanw.main.jp/sitemap.xml

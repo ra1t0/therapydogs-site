@@ -1,0 +1,186 @@
+/* ================================
+   TRAINING PAGE CSS
+================================ */
+
+/* ===== HERO ===== */
+
+.train-hero {
+    width: 100%;
+    height: 45vh;
+    background-image: url('../images/training-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.train-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.train-hero-title {
+    color: white;
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.train-hero-sub {
+    color: #eee;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* ===== LEAD DESIGN ===== */
+
+.lead-section {
+    padding-top: 40px;
+}
+
+.lead-box {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 28px;
+    background: linear-gradient(135deg, #fff7f1, #ffffff);
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.lead {
+    font-size: 1.15rem;
+    line-height: 1.9;
+    color: #444;
+}
+
+.lead strong {
+    color: #ff8f5a;
+    font-weight: 700;
+}
+
+
+/* ===== TEXT ===== */
+
+.section-text {
+    max-width: 800px;
+    margin: 15px auto;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #444;
+    text-align: center;
+}
+
+/* ===== CHECK LIST ===== */
+
+.check-list {
+    max-width: 600px;
+    margin: 20px auto;
+    list-style: none;
+    padding: 0;
+}
+
+.check-list li {
+    padding-left: 28px;
+    position: relative;
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.check-list li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #ff9f68;
+    font-weight: bold;
+}
+
+/* ===== PRICE TABLE ===== */
+
+.price-table {
+    margin: 30px auto;
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.price-table th,
+.price-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.price-table th {
+    background: #ffe6d1;
+    font-weight: bold;
+}
+
+.price-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* ===== NOTE ===== */
+
+.note {
+    text-align: center;
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* ===== FAQ ===== */
+
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.faq-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.faq-q {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.faq-a {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #555;
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+
+    .train-hero-title {
+        font-size: 1.8rem;
+    }
+
+    .train-hero-sub {
+        font-size: 1rem;
+    }
+
+    .section-text {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+}
